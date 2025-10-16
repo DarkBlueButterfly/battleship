@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Battleship</title>
+  <script defer src="main.js"></script></head>
+  <body>
+    <div id="header">
+      <h1>Battleship</h1>
+    </div>
+    <div id="main">
+      <!-- <div class="turn"></div> -->
+      <!-- <div id="boards"> -->
+      <!-- <div id="user-board" class="board"></div> -->
+      <!-- <div id="enemy-board" class="board"></div> -->
+      <!-- </div> -->
+      <dialog id="new-user">
+        <form method="dialog">
+          <div>What name do you choose?</div>
+          <div>
+            <label for="playerOne">User</label>
+            <input
+              type="text"
+              id="playerOne"
+              name="playerOne"
+              required
+              value="Captain"
+            />
+          </div>
+          <div>
+            <button class="cancel-btn">Cancel</button>
+            <button class="confirm-btn">Confirm</button>
+          </div>
+        </form>
+      </dialog>
+    </div>
+  </body>
+</html>
